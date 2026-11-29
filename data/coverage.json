@@ -1,5 +1,5 @@
 {
-  "run": "2026-11-27",
+  "run": "2026-11-29",
   "fy": "2025-26",
   "providers": [
     "bing_news"
@@ -14,19 +14,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Union government announces welfare scheme crore",
+          "query": "Union government scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "announcements",
-          "results": 8,
-          "trusted": 3,
-          "new": 0
+          "theme": "disbursements",
+          "results": 10,
+          "trusted": 5,
+          "new": 1
         }
       ],
-      "pages_read": 0,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
       "untrusted_skipped": 5,
-      "already_seen": 3,
+      "already_seen": 4,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -46,18 +46,18 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Andhra Pradesh announces welfare scheme crore",
+          "query": "Andhra Pradesh new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 4,
-          "trusted": 3,
-          "new": 1
+          "theme": "new_schemes",
+          "results": 5,
+          "trusted": 5,
+          "new": 3
         }
       ],
-      "pages_read": 0,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
+      "untrusted_skipped": 0,
       "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
@@ -100,9 +100,9 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Arunachal Pradesh new scheme launched yojana beneficiaries",
+          "query": "Arunachal Pradesh scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "new_schemes",
+          "theme": "disbursements",
           "results": 2,
           "trusted": 0,
           "new": 0
@@ -132,11 +132,11 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Assam announces welfare scheme crore",
+          "query": "Assam new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 5,
-          "trusted": 0,
+          "theme": "new_schemes",
+          "results": 7,
+          "trusted": 2,
           "new": 0
         }
       ],
@@ -144,7 +144,7 @@
       "official_pages": 0,
       "failures": {},
       "untrusted_skipped": 5,
-      "already_seen": 0,
+      "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -179,31 +179,36 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "बिहार नई योजना शुरू लाभार्थी",
+          "query": "बिहार सरकार योजना घोषणा करोड़",
           "lang": "hi",
-          "theme": "new_schemes",
-          "results": 7,
-          "trusted": 4,
-          "new": 1
+          "theme": "announcements",
+          "results": 10,
+          "trusted": 3,
+          "new": 3
         }
       ],
-      "pages_read": 1,
-      "official_pages": 2,
+      "pages_read": 2,
+      "official_pages": 1,
       "failures": {},
-      "untrusted_skipped": 3,
-      "already_seen": 3,
+      "untrusted_skipped": 7,
+      "already_seen": 0,
       "schemes_touched": [
-        "BR-जी-राम-जी",
-        "BR-प्रधानमंत्री-आवास"
+        "BR-mahila-rojgar",
+        "BR-छोटे-उद्योग",
+        "BR-प्रधानमंत्री-आवास",
+        "BR-प्रधानमंत्री-सूक्ष्म-खाद्य-उद्यम-उन्नयन"
       ],
-      "new_schemes": [],
+      "new_schemes": [
+        "BR-छोटे-उद्योग",
+        "BR-प्रधानमंत्री-सूक्ष्म-खाद्य-उद्यम-उन्नयन"
+      ],
       "claims_added": 0,
       "newsrooms": {
         "Bihar CM – news": {
           "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-          "listing_ids": "4505–4524",
-          "new_listed": 2,
-          "items_read": 2
+          "listing_ids": "4506–4525",
+          "new_listed": 1,
+          "items_read": 1
         }
       },
       "verification_searches": [],
@@ -327,30 +332,22 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "छत्तीसगढ़ सरकार योजना घोषणा करोड़",
+          "query": "छत्तीसगढ़ योजना करोड़ राशि खाते में अंतरित",
           "lang": "hi",
-          "theme": "announcements",
-          "results": 9,
-          "trusted": 6,
-          "new": 4
+          "theme": "disbursements",
+          "results": 5,
+          "trusted": 2,
+          "new": 1
         }
       ],
-      "pages_read": 4,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
       "untrusted_skipped": 3,
-      "already_seen": 2,
-      "schemes_touched": [
-        "CG-आय-वृद्धि",
-        "CG-एआई-मिशन",
-        "CG-ग्राम-सड़क"
-      ],
-      "new_schemes": [
-        "CG-आय-वृद्धि",
-        "CG-एआई-मिशन",
-        "CG-ग्राम-सड़क"
-      ],
-      "claims_added": 2,
+      "already_seen": 1,
+      "schemes_touched": [],
+      "new_schemes": [],
+      "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -389,35 +386,32 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "दिल्ली सरकार योजना घोषणा करोड़",
+          "query": "दिल्ली योजना करोड़ राशि खाते में अंतरित",
           "lang": "hi",
-          "theme": "announcements",
-          "results": 10,
-          "trusted": 5,
-          "new": 4
+          "theme": "disbursements",
+          "results": 4,
+          "trusted": 3,
+          "new": 1
         }
       ],
-      "pages_read": 3,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 5,
-      "already_seen": 1,
+      "untrusted_skipped": 1,
+      "already_seen": 2,
       "schemes_touched": [
-        "DL-mahila-samridhi",
-        "DL-एलपीएससी",
+        "DL-lakshmi",
         "DL-दिल्ली-लक्ष्मी",
-        "DL-परिवार-राशन-कार्ड",
-        "DL-लाभार्थी-बुजुर्ग-पेंशन",
-        "DL-विधवा-पेंशन"
+        "DL-महिला-कल्याण",
+        "DL-लक्ष्मी"
       ],
       "new_schemes": [
-        "DL-एलपीएससी",
+        "DL-lakshmi",
         "DL-दिल्ली-लक्ष्मी",
-        "DL-परिवार-राशन-कार्ड",
-        "DL-लाभार्थी-बुजुर्ग-पेंशन",
-        "DL-विधवा-पेंशन"
+        "DL-महिला-कल्याण",
+        "DL-लक्ष्मी"
       ],
-      "claims_added": 1,
+      "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -442,19 +436,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Goa announces welfare scheme crore",
+          "query": "Goa new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 2,
-          "trusted": 0,
-          "new": 0
+          "theme": "new_schemes",
+          "results": 6,
+          "trusted": 3,
+          "new": 1
         }
       ],
-      "pages_read": 0,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 2,
-      "already_seen": 0,
+      "untrusted_skipped": 3,
+      "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -482,21 +476,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Gujarat scheme crore transferred to beneficiaries accounts",
+          "query": "Gujarat new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 6,
+          "theme": "new_schemes",
+          "results": 10,
           "trusted": 2,
-          "new": 2
+          "new": 0
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
-      "failures": {
-        "HTTP 403": 1
-      },
-      "untrusted_skipped": 4,
-      "already_seen": 0,
+      "failures": {},
+      "untrusted_skipped": 8,
+      "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -545,22 +537,28 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "हिमाचल प्रदेश योजना करोड़ राशि खाते में अंतरित",
+          "query": "हिमाचल प्रदेश नई योजना शुरू लाभार्थी",
           "lang": "hi",
-          "theme": "disbursements",
-          "results": 3,
-          "trusted": 2,
+          "theme": "new_schemes",
+          "results": 8,
+          "trusted": 4,
           "new": 1
         }
       ],
       "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
-      "already_seen": 1,
-      "schemes_touched": [],
-      "new_schemes": [],
-      "claims_added": 0,
+      "untrusted_skipped": 4,
+      "already_seen": 3,
+      "schemes_touched": [
+        "HP-उन्हें",
+        "HP-सुखी-परिवार"
+      ],
+      "new_schemes": [
+        "HP-उन्हें",
+        "HP-सुखी-परिवार"
+      ],
+      "claims_added": 2,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -613,36 +611,27 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "हरियाणा नई योजना शुरू लाभार्थी",
+          "query": "हरियाणा सरकार योजना घोषणा करोड़",
           "lang": "hi",
-          "theme": "new_schemes",
-          "results": 4,
-          "trusted": 3,
-          "new": 2
+          "theme": "announcements",
+          "results": 8,
+          "trusted": 4,
+          "new": 4
         }
       ],
-      "pages_read": 2,
+      "pages_read": 4,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
-      "already_seen": 1,
+      "untrusted_skipped": 4,
+      "already_seen": 0,
       "schemes_touched": [
-        "HR-आयुष्मान-भारत",
-        "HR-चिरायु",
-        "HR-चिरायु-आयुष्मान-हरियाणा",
-        "HR-जरूरी-जानकारी-डिटेल्स",
-        "HR-नोटिफिकेशन-हरियाणा-सामान्य-बेरोजगारी-भत्ता",
-        "HR-परिवार"
+        "HR-lado-laxmi",
+        "HR-निर्णय-सबसे-महत्वपूर्ण"
       ],
       "new_schemes": [
-        "HR-आयुष्मान-भारत",
-        "HR-चिरायु",
-        "HR-चिरायु-आयुष्मान-हरियाणा",
-        "HR-जरूरी-जानकारी-डिटेल्स",
-        "HR-नोटिफिकेशन-हरियाणा-सामान्य-बेरोजगारी-भत्ता",
-        "HR-परिवार"
+        "HR-निर्णय-सबसे-महत्वपूर्ण"
       ],
-      "claims_added": 0,
+      "claims_added": 5,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -681,21 +670,31 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "झारखंड योजना करोड़ राशि खाते में अंतरित",
+          "query": "झारखंड नई योजना शुरू लाभार्थी",
           "lang": "hi",
-          "theme": "disbursements",
+          "theme": "new_schemes",
           "results": 2,
-          "trusted": 1,
-          "new": 0
+          "trusted": 2,
+          "new": 2
         }
       ],
-      "pages_read": 0,
+      "pages_read": 2,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
-      "already_seen": 1,
-      "schemes_touched": [],
-      "new_schemes": [],
+      "untrusted_skipped": 0,
+      "already_seen": 0,
+      "schemes_touched": [
+        "JH-इसपर",
+        "JH-प्रस्तावित",
+        "JH-विबी-जीरामजी",
+        "JH-समग्र-शिक्षा-अभियान"
+      ],
+      "new_schemes": [
+        "JH-इसपर",
+        "JH-प्रस्तावित",
+        "JH-विबी-जीरामजी",
+        "JH-समग्र-शिक्षा-अभियान"
+      ],
       "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
@@ -742,10 +741,10 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Jammu and Kashmir announces welfare scheme crore",
+          "query": "Jammu and Kashmir scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "announcements",
-          "results": 1,
+          "theme": "disbursements",
+          "results": 2,
           "trusted": 0,
           "new": 0
         }
@@ -753,7 +752,7 @@
       "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
+      "untrusted_skipped": 2,
       "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
@@ -789,10 +788,10 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "ಕರ್ನಾಟಕ ಯೋಜನೆ ಕೋಟಿ ಖಾತೆಗೆ ಜಮಾ",
+          "query": "ಕರ್ನಾಟಕ ಹೊಸ ಯೋಜನೆ ಆರಂಭ ಫಲಾನುಭವಿ",
           "lang": "kn",
-          "theme": "disbursements",
-          "results": 1,
+          "theme": "new_schemes",
+          "results": 0,
           "trusted": 0,
           "new": 0
         }
@@ -800,7 +799,7 @@
       "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
+      "untrusted_skipped": 0,
       "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
@@ -829,10 +828,10 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Kerala announces welfare scheme crore",
+          "query": "Kerala new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 4,
+          "theme": "new_schemes",
+          "results": 5,
           "trusted": 3,
           "new": 1
         }
@@ -840,7 +839,7 @@
       "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
+      "untrusted_skipped": 2,
       "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
@@ -861,10 +860,10 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "महाराष्ट्र योजना करोड़ राशि खाते में अंतरित",
-          "lang": "hi",
-          "theme": "disbursements",
-          "results": 2,
+          "query": "महाराष्ट्र नवीन योजना सुरू लाभार्थी",
+          "lang": "mr",
+          "theme": "new_schemes",
+          "results": 1,
           "trusted": 1,
           "new": 0
         }
@@ -872,7 +871,7 @@
       "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 1,
+      "untrusted_skipped": 0,
       "already_seen": 1,
       "schemes_touched": [],
       "new_schemes": [],
@@ -923,20 +922,18 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Meghalaya new scheme launched yojana beneficiaries",
+          "query": "Meghalaya scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "new_schemes",
-          "results": 3,
-          "trusted": 1,
-          "new": 1
+          "theme": "disbursements",
+          "results": 1,
+          "trusted": 0,
+          "new": 0
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
-      "failures": {
-        "HTTP 403": 1
-      },
-      "untrusted_skipped": 2,
+      "failures": {},
+      "untrusted_skipped": 1,
       "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
@@ -972,11 +969,11 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Manipur scheme crore transferred to beneficiaries accounts",
+          "query": "Manipur announces welfare scheme crore",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 3,
-          "trusted": 2,
+          "theme": "announcements",
+          "results": 1,
+          "trusted": 0,
           "new": 0
         }
       ],
@@ -984,7 +981,7 @@
       "official_pages": 0,
       "failures": {},
       "untrusted_skipped": 1,
-      "already_seen": 2,
+      "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1004,17 +1001,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Madhya Pradesh scheme crore transferred to beneficiaries accounts",
+          "query": "Madhya Pradesh new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 8,
-          "trusted": 1,
-          "new": 0
+          "theme": "new_schemes",
+          "results": 10,
+          "trusted": 3,
+          "new": 2
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
-      "failures": {},
+      "failures": {
+        "HTTP 403": 2
+      },
       "untrusted_skipped": 7,
       "already_seen": 1,
       "schemes_touched": [],
@@ -1072,19 +1071,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Mizoram scheme crore transferred to beneficiaries accounts",
+          "query": "Mizoram announces welfare scheme crore",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 5,
-          "trusted": 5,
-          "new": 1
+          "theme": "announcements",
+          "results": 1,
+          "trusted": 0,
+          "new": 0
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 0,
-      "already_seen": 4,
+      "untrusted_skipped": 1,
+      "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1104,19 +1103,21 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Nagaland announces welfare scheme crore",
+          "query": "Nagaland new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 1,
-          "trusted": 0,
-          "new": 0
+          "theme": "new_schemes",
+          "results": 6,
+          "trusted": 5,
+          "new": 1
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
-      "failures": {},
+      "failures": {
+        "HTTP 403": 1
+      },
       "untrusted_skipped": 1,
-      "already_seen": 0,
+      "already_seen": 4,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1165,11 +1166,11 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Odisha new scheme launched yojana beneficiaries",
+          "query": "Odisha scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "new_schemes",
-          "results": 10,
-          "trusted": 5,
+          "theme": "disbursements",
+          "results": 6,
+          "trusted": 4,
           "new": 1
         }
       ],
@@ -1178,8 +1179,8 @@
       "failures": {
         "HTTP 403": 1
       },
-      "untrusted_skipped": 5,
-      "already_seen": 4,
+      "untrusted_skipped": 2,
+      "already_seen": 3,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1199,28 +1200,30 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "पंजाब योजना करोड़ राशि खाते में अंतरित",
+          "query": "पंजाब नई योजना शुरू लाभार्थी",
           "lang": "hi",
-          "theme": "disbursements",
-          "results": 1,
-          "trusted": 1,
-          "new": 1
+          "theme": "new_schemes",
+          "results": 3,
+          "trusted": 3,
+          "new": 3
         }
       ],
-      "pages_read": 1,
+      "pages_read": 2,
       "official_pages": 0,
-      "failures": {},
+      "failures": {
+        "HTTP 403": 1
+      },
       "untrusted_skipped": 0,
       "already_seen": 0,
       "schemes_touched": [
-        "PB-आशीर्वाद",
-        "PB-राशि-आशीर्वाद"
+        "PB-धीयां-सतिकार",
+        "PB-विशेष-अभियान"
       ],
       "new_schemes": [
-        "PB-आशीर्वाद",
-        "PB-राशि-आशीर्वाद"
+        "PB-धीयां-सतिकार",
+        "PB-विशेष-अभियान"
       ],
-      "claims_added": 2,
+      "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -1245,26 +1248,30 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Puducherry announces welfare scheme crore",
+          "query": "Puducherry new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 5,
-          "trusted": 4,
-          "new": 4
+          "theme": "new_schemes",
+          "results": 7,
+          "trusted": 5,
+          "new": 2
         }
       ],
-      "pages_read": 3,
+      "pages_read": 1,
       "official_pages": 0,
-      "failures": {},
-      "untrusted_skipped": 1,
-      "already_seen": 0,
+      "failures": {
+        "HTTP 403": 1
+      },
+      "untrusted_skipped": 2,
+      "already_seen": 3,
       "schemes_touched": [
-        "PY-svanidhi-samman"
+        "PY-mahatma-gandhi-national-rural-employment-guarantee",
+        "PY-viksit-bharat-guarantee-for-rozgar-ajeevika-mission"
       ],
       "new_schemes": [
-        "PY-svanidhi-samman"
+        "PY-mahatma-gandhi-national-rural-employment-guarantee",
+        "PY-viksit-bharat-guarantee-for-rozgar-ajeevika-mission"
       ],
-      "claims_added": 2,
+      "claims_added": 1,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -1281,19 +1288,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "राजस्थान सरकार योजना घोषणा करोड़",
+          "query": "राजस्थान योजना करोड़ राशि खाते में अंतरित",
           "lang": "hi",
-          "theme": "announcements",
-          "results": 10,
-          "trusted": 1,
+          "theme": "disbursements",
+          "results": 2,
+          "trusted": 2,
           "new": 0
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 9,
-      "already_seen": 1,
+      "untrusted_skipped": 0,
+      "already_seen": 2,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1364,19 +1371,19 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Sikkim scheme crore transferred to beneficiaries accounts",
+          "query": "Sikkim announces welfare scheme crore",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 2,
-          "trusted": 2,
-          "new": 0
+          "theme": "announcements",
+          "results": 3,
+          "trusted": 1,
+          "new": 1
         }
       ],
-      "pages_read": 0,
+      "pages_read": 1,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 0,
-      "already_seen": 2,
+      "untrusted_skipped": 2,
+      "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1396,28 +1403,22 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "தமிழ்நாடு அரசு திட்டம் அறிவிப்பு கோடி",
+          "query": "தமிழ்நாடு திட்டம் கோடி வங்கி கணக்கில் வரவு",
           "lang": "ta",
-          "theme": "announcements",
-          "results": 7,
-          "trusted": 3,
-          "new": 2
+          "theme": "disbursements",
+          "results": 1,
+          "trusted": 0,
+          "new": 0
         }
       ],
-      "pages_read": 2,
+      "pages_read": 0,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 4,
-      "already_seen": 1,
-      "schemes_touched": [
-        "TN-இலவச-சிலிண்டர்-வழங்கும்-பிரதமரின்-உஜ்வாலா",
-        "TN-போதைப்-பொருள்-இல்லா-தமிழ்நாடு"
-      ],
-      "new_schemes": [
-        "TN-இலவச-சிலிண்டர்-வழங்கும்-பிரதமரின்-உஜ்வாலா",
-        "TN-போதைப்-பொருள்-இல்லா-தமிழ்நாடு"
-      ],
-      "claims_added": 5,
+      "untrusted_skipped": 1,
+      "already_seen": 0,
+      "schemes_touched": [],
+      "new_schemes": [],
+      "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -1458,19 +1459,21 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Tripura announces welfare scheme crore",
+          "query": "Tripura new scheme launched yojana beneficiaries",
           "lang": "en",
-          "theme": "announcements",
-          "results": 4,
-          "trusted": 0,
-          "new": 0
+          "theme": "new_schemes",
+          "results": 9,
+          "trusted": 7,
+          "new": 1
         }
       ],
       "pages_read": 0,
       "official_pages": 0,
-      "failures": {},
-      "untrusted_skipped": 4,
-      "already_seen": 0,
+      "failures": {
+        "HTTP 403": 1
+      },
+      "untrusted_skipped": 2,
+      "already_seen": 6,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1505,20 +1508,20 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Telangana scheme crore transferred to beneficiaries accounts",
+          "query": "Telangana announces welfare scheme crore",
           "lang": "en",
-          "theme": "disbursements",
-          "results": 4,
-          "trusted": 2,
-          "new": 2
+          "theme": "announcements",
+          "results": 9,
+          "trusted": 1,
+          "new": 1
         }
       ],
-      "pages_read": 1,
+      "pages_read": 0,
       "official_pages": 0,
       "failures": {
         "HTTP 403": 1
       },
-      "untrusted_skipped": 2,
+      "untrusted_skipped": 8,
       "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
@@ -1554,21 +1557,29 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "उत्तराखंड नई योजना शुरू लाभार्थी",
+          "query": "उत्तराखंड सरकार योजना घोषणा करोड़",
           "lang": "hi",
-          "theme": "new_schemes",
-          "results": 5,
-          "trusted": 3,
-          "new": 0
+          "theme": "announcements",
+          "results": 10,
+          "trusted": 4,
+          "new": 4
         }
       ],
-      "pages_read": 0,
+      "pages_read": 4,
       "official_pages": 0,
       "failures": {},
-      "untrusted_skipped": 2,
-      "already_seen": 3,
-      "schemes_touched": [],
-      "new_schemes": [],
+      "untrusted_skipped": 6,
+      "already_seen": 0,
+      "schemes_touched": [
+        "UK-अन्य",
+        "UK-उन्होंने-कहा-कि",
+        "UK-भुली"
+      ],
+      "new_schemes": [
+        "UK-अन्य",
+        "UK-उन्होंने-कहा-कि",
+        "UK-भुली"
+      ],
       "claims_added": 0,
       "newsrooms": {},
       "verification_searches": [],
@@ -1586,22 +1597,35 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "Uttar Pradesh new scheme launched yojana beneficiaries",
+          "query": "Uttar Pradesh announces welfare scheme crore",
           "lang": "en",
-          "theme": "new_schemes",
+          "theme": "announcements",
           "results": 10,
           "trusted": 3,
-          "new": 1
+          "new": 3
         }
       ],
-      "pages_read": 1,
+      "pages_read": 2,
       "official_pages": 0,
-      "failures": {},
+      "failures": {
+        "HTTP 403": 1
+      },
       "untrusted_skipped": 7,
-      "already_seen": 2,
-      "schemes_touched": [],
-      "new_schemes": [],
-      "claims_added": 0,
+      "already_seen": 0,
+      "schemes_touched": [
+        "UP-awas",
+        "UP-mgnregs-and-ajeevika-mission",
+        "UP-nirashrit-mahila-pension",
+        "UP-old-pension",
+        "UP-samagra-shiksha-abhiyan"
+      ],
+      "new_schemes": [
+        "UP-awas",
+        "UP-mgnregs-and-ajeevika-mission",
+        "UP-nirashrit-mahila-pension",
+        "UP-old-pension"
+      ],
+      "claims_added": 11,
       "newsrooms": {},
       "verification_searches": [],
       "not_reached": false,
@@ -1640,21 +1664,21 @@
       "queries": [
         {
           "provider": "bing_news",
-          "query": "West Bengal new scheme launched yojana beneficiaries",
+          "query": "West Bengal scheme crore transferred to beneficiaries accounts",
           "lang": "en",
-          "theme": "new_schemes",
-          "results": 8,
-          "trusted": 3,
-          "new": 2
+          "theme": "disbursements",
+          "results": 2,
+          "trusted": 1,
+          "new": 1
         }
       ],
-      "pages_read": 1,
+      "pages_read": 0,
       "official_pages": 0,
       "failures": {
         "HTTP 403": 1
       },
-      "untrusted_skipped": 5,
-      "already_seen": 1,
+      "untrusted_skipped": 1,
+      "already_seen": 0,
       "schemes_touched": [],
       "new_schemes": [],
       "claims_added": 0,
@@ -1685,7 +1709,7 @@
         "discovery": 32,
         "verification": 0
       },
-      "month": 370
+      "month": 402
     }
   },
   "ai_extraction_stats": {
@@ -1696,7 +1720,7 @@
     "errors": 22
   },
   "verification": {
-    "claims": 95,
+    "claims": 101,
     "verified": 25,
     "disbursed_set": 6
   },
@@ -12460,6 +12484,297 @@
       },
       "WB": {
         "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 1,
+        "new_schemes": 0,
+        "queries": 1
+      }
+    },
+    {
+      "run": "2026-11-29",
+      "CENTRE": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "AP": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 3,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "AR": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "AS": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 2,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "BR": {
+        "pages_read": 2,
+        "official_pages": 1,
+        "claims_added": 0,
+        "surfaced_by_search": 10,
+        "schemes_on_record": 30,
+        "new_schemes": 2,
+        "queries": 1
+      },
+      "CG": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 2,
+        "schemes_on_record": 5,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "DL": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 2,
+        "new_schemes": 4,
+        "queries": 1
+      },
+      "GA": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 1,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "GJ": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 4,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "HP": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 2,
+        "surfaced_by_search": 2,
+        "schemes_on_record": 7,
+        "new_schemes": 2,
+        "queries": 1
+      },
+      "HR": {
+        "pages_read": 4,
+        "official_pages": 0,
+        "claims_added": 5,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 4,
+        "new_schemes": 1,
+        "queries": 1
+      },
+      "JH": {
+        "pages_read": 2,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 5,
+        "new_schemes": 4,
+        "queries": 1
+      },
+      "JK": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 2,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "KA": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 1,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "KL": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "MH": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 4,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "ML": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 2,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "MN": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "MP": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 6,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "MZ": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "NL": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 4,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "OD": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 1,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "PB": {
+        "pages_read": 2,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 2,
+        "new_schemes": 2,
+        "queries": 1
+      },
+      "PY": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 1,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 2,
+        "queries": 1
+      },
+      "RJ": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 7,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "SK": {
+        "pages_read": 1,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "TN": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 1,
+        "schemes_on_record": 4,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "TR": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 2,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "TS": {
+        "pages_read": 0,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 2,
+        "new_schemes": 0,
+        "queries": 1
+      },
+      "UK": {
+        "pages_read": 4,
+        "official_pages": 0,
+        "claims_added": 0,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 0,
+        "new_schemes": 3,
+        "queries": 1
+      },
+      "UP": {
+        "pages_read": 2,
+        "official_pages": 0,
+        "claims_added": 11,
+        "surfaced_by_search": 0,
+        "schemes_on_record": 3,
+        "new_schemes": 4,
+        "queries": 1
+      },
+      "WB": {
+        "pages_read": 0,
         "official_pages": 0,
         "claims_added": 0,
         "surfaced_by_search": 0,
