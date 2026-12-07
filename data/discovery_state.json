@@ -4634,7 +4634,7 @@
     "bing_news|Jammu and Kashmir सरकार योजना घोषणा करोड़": "2026-12-04",
     "bing_news|Karnataka new scheme launched yojana beneficiaries": "2026-12-04",
     "bing_news|Kerala scheme crore transferred to beneficiaries accounts": "2026-12-01",
-    "bing_news|Maharashtra new scheme launched yojana beneficiaries": "2026-11-19",
+    "bing_news|Maharashtra new scheme launched yojana beneficiaries": "2026-12-07",
     "bing_news|Meghalaya announces welfare scheme crore": "2026-12-01",
     "bing_news|Manipur new scheme launched yojana beneficiaries": "2026-12-01",
     "bing_news|मध्य प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-04",
@@ -4740,9 +4740,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-10-27": {
-        "discovery": 17
-      },
       "2026-10-28": {
         "discovery": 1
       },
@@ -4856,30 +4853,14 @@
       },
       "2026-12-06": {
         "discovery": 16
+      },
+      "2026-12-07": {
+        "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-10-27": {
-        "CENTRE": 1,
-        "BR": 1,
-        "CG": 1,
-        "DL": 1,
-        "GJ": 1,
-        "HP": 1,
-        "HR": 1,
-        "JH": 1,
-        "JK": 1,
-        "KA": 1,
-        "MH": 1,
-        "MP": 1,
-        "PB": 1,
-        "RJ": 1,
-        "TN": 1,
-        "UK": 1,
-        "UP": 1
-      },
       "2026-10-28": {
         "MH": 1
       },
@@ -5476,6 +5457,9 @@
         "TR": 1,
         "TS": 1,
         "WB": 1
+      },
+      "2026-12-07": {
+        "MH": 1
       }
     }
   },
@@ -6096,5 +6080,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-06"
+  "saved": "2026-12-07"
 }
