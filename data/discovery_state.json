@@ -5172,41 +5172,121 @@
     "https://www.livemint.com/hindi/money/cm-kamal-yojana-up-women-10000-rupees-payment-date-required-documents-application-process-241797219990753.html": [
       "2026-12-14",
       "UP"
+    ],
+    "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/15/nda-govt-in-andhra-pradesh-claims-turnaround-cites-rs-284l-crore-spend": [
+      "2026-12-15",
+      "AP"
+    ],
+    "https://www.thehindu.com/news/national/andhra-pradesh/155-nellore-welfare-hostels-set-for-upgrade-with-3480-crore-csr-funding/article71814022.ece": [
+      "2026-12-15",
+      "AP"
+    ],
+    "https://www.thehindu.com/news/national/andhra-pradesh/vizag-mp-urges-people-to-use-government-welfare-schemes/article71810930.ece": [
+      "2026-12-15",
+      "AP"
+    ],
+    "https://www.deccanherald.com/india/assam/assam-cabinet-approves-farm-loan-settlement-scheme-35-lakh-to-benefit-4252951": [
+      "2026-12-15",
+      "AS"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4552": [
+      "2026-12-15",
+      "BR"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4553": [
+      "2026-12-15",
+      "BR"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4554": [
+      "2026-12-15",
+      "BR"
+    ],
+    "https://www.thehindu.com/news/national/kerala/state-sanctions-2-crore-for-coir-workers-welfare-fund-announces-wage-hike/article71804133.ece": [
+      "2026-12-15",
+      "KL"
+    ],
+    "https://www.thehindu.com/news/national/kerala/kerala-cm-promises-special-recruitment-drive-to-address-scst-quota-shortfall/article71803038.ece": [
+      "2026-12-15",
+      "KL"
+    ],
+    "https://english.mathrubhumi.com/news/nri/expat-pension-row-amid-flak-kerala-cm-clarifies-he-flagged-disparity-says-scheme-will-continue-cwt6961o": [
+      "2026-12-15",
+      "KL"
+    ],
+    "https://english.mathrubhumi.com/news/kerala/pm-shri-row-kerala-gets-long-pending-10658-crore-but-education-funding-deadlock-continues-tgdhq80l": [
+      "2026-12-15",
+      "KL"
+    ],
+    "https://www.jagran.com/maharashtra/mumbai-maharashtra-announces-57-757-crore-drought-relief-package-40470118.html": [
+      "2026-12-15",
+      "MH"
+    ],
+    "https://economictimes.indiatimes.com/news/india/manipur-launches-we-manipur-womens-scheme-with-rs-350-crore-budget-ahead-of-assembly-polls/articleshow/136694289.cms": [
+      "2026-12-15",
+      "MN"
+    ],
+    "https://www.newindianexpress.com/india/2026/Dec/12/ahead-of-polls-manipur-launches-rs-350-crore-women-empowerment-scheme": [
+      "2026-12-15",
+      "MN"
+    ],
+    "https://ddnews.gov.in/en/shivraj-singh-chouhan-announces-rs-2509-75-crore-development-package-for-northeast/": [
+      "2026-12-15",
+      "NL"
+    ],
+    "https://www.newindianexpress.com/states/odisha/2026/Dec/13/antyodaya-gruha-yojana-to-add-291-lakh-new-houses-in-odisha": [
+      "2026-12-15",
+      "OD"
+    ],
+    "https://timesofindia.indiatimes.com/real-estate/news/puducherry-offers-up-to-rs-40000-to-repair-thatched-homes-of-ex-servicemen-who-can-apply/articleshow/132664319.cms": [
+      "2026-12-15",
+      "PY"
+    ],
+    "https://www.moneycontrol.com/news/india/how-an-assembly-disclosure-has-put-spotlight-back-on-tmc-s-lakshmir-bhandar-scheme-14104627.html": [
+      "2026-12-15",
+      "WB"
+    ],
+    "https://www.thehindu.com/news/national/west-bengal/ten-lakh-names-of-men-fraudulently-included-in-lakshmir-bhandar-list-says-bengal-minister/article71818346.ece": [
+      "2026-12-15",
+      "WB"
+    ],
+    "https://timesofindia.indiatimes.com/city/kolkata/west-bengal-caps-annapurna-yojana-benefits-to-2-eldest-women-per-family/articleshow/136734993.cms": [
+      "2026-12-15",
+      "WB"
     ]
   },
   "queries": {
     "bing_news|Union government announces welfare scheme crore": "2026-12-09",
-    "bing_news|Andhra Pradesh announces welfare scheme crore": "2026-12-06",
-    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2026-12-06",
-    "bing_news|Assam announces welfare scheme crore": "2026-12-06",
+    "bing_news|Andhra Pradesh announces welfare scheme crore": "2026-12-15",
+    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2026-12-15",
+    "bing_news|Assam announces welfare scheme crore": "2026-12-15",
     "bing_news|बिहार नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|छत्तीसगढ़ सरकार योजना घोषणा करोड़": "2026-12-09",
     "bing_news|दिल्ली सरकार योजना घोषणा करोड़": "2026-12-09",
-    "bing_news|Goa announces welfare scheme crore": "2026-12-06",
+    "bing_news|Goa announces welfare scheme crore": "2026-12-15",
     "bing_news|Gujarat scheme crore transferred to beneficiaries accounts": "2026-12-09",
     "bing_news|हिमाचल प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
     "bing_news|हरियाणा नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|झारखंड योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
     "bing_news|Jammu and Kashmir announces welfare scheme crore": "2026-12-09",
     "bing_news|ಕರ್ನಾಟಕ ಯೋಜನೆ ಕೋಟಿ ಖಾತೆಗೆ ಜಮಾ": "2026-12-09",
-    "bing_news|Kerala announces welfare scheme crore": "2026-12-06",
-    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2026-12-06",
-    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2026-12-06",
-    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2026-12-06",
+    "bing_news|Kerala announces welfare scheme crore": "2026-12-15",
+    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2026-12-15",
+    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2026-12-15",
+    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2026-12-15",
     "bing_news|Madhya Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-09",
-    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2026-12-06",
-    "bing_news|Nagaland announces welfare scheme crore": "2026-12-06",
-    "bing_news|Odisha new scheme launched yojana beneficiaries": "2026-12-06",
+    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2026-12-15",
+    "bing_news|Nagaland announces welfare scheme crore": "2026-12-15",
+    "bing_news|Odisha new scheme launched yojana beneficiaries": "2026-12-15",
     "bing_news|पंजाब योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
-    "bing_news|Puducherry announces welfare scheme crore": "2026-12-06",
+    "bing_news|Puducherry announces welfare scheme crore": "2026-12-15",
     "bing_news|राजस्थान सरकार योजना घोषणा करोड़": "2026-12-09",
-    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2026-12-06",
+    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2026-12-15",
     "bing_news|தமிழ்நாடு அரசு திட்டம் அறிவிப்பு கோடி": "2026-12-09",
-    "bing_news|Tripura announces welfare scheme crore": "2026-12-06",
-    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2026-12-06",
+    "bing_news|Tripura announces welfare scheme crore": "2026-12-15",
+    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2026-12-15",
     "bing_news|उत्तराखंड नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|Uttar Pradesh new scheme launched yojana beneficiaries": "2026-12-09",
-    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2026-12-06",
+    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2026-12-15",
     "bing_news|केंद्र सरकार सरकार योजना घोषणा करोड़": "2026-12-04",
     "bing_news|Andhra Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-10",
     "bing_news|Arunachal Pradesh announces welfare scheme crore": "2026-12-10",
@@ -5328,9 +5408,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-11-04": {
-        "discovery": 17
-      },
       "2026-11-05": {
         "discovery": 17
       },
@@ -5444,30 +5521,14 @@
       },
       "2026-12-14": {
         "discovery": 17
+      },
+      "2026-12-15": {
+        "discovery": 16
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-04": {
-        "CENTRE": 1,
-        "BR": 1,
-        "CG": 1,
-        "DL": 1,
-        "GJ": 1,
-        "HP": 1,
-        "HR": 1,
-        "JH": 1,
-        "JK": 1,
-        "KA": 1,
-        "MH": 1,
-        "MP": 1,
-        "PB": 1,
-        "RJ": 1,
-        "TN": 1,
-        "UK": 1,
-        "UP": 1
-      },
       "2026-11-05": {
         "CENTRE": 1,
         "BR": 1,
@@ -6097,13 +6158,31 @@
         "TN": 1,
         "UK": 1,
         "UP": 1
+      },
+      "2026-12-15": {
+        "AP": 1,
+        "AR": 1,
+        "AS": 1,
+        "GA": 1,
+        "KL": 1,
+        "MH": 1,
+        "ML": 1,
+        "MN": 1,
+        "MZ": 1,
+        "NL": 1,
+        "OD": 1,
+        "PY": 1,
+        "SK": 1,
+        "TR": 1,
+        "TS": 1,
+        "WB": 1
       }
     }
   },
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4551,
+      "max_id": 4554,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -6237,6 +6316,7 @@
       "AP-kisan-samman-nidhi",
       "AP-muft-bijli",
       "AP-rbi-s-depositor-education-and-awareness-fund",
+      "AP-s-relief-fund",
       "AP-state-disaster-response-fund",
       "AP-stree-shakti",
       "AP-suraksha-bima",
@@ -6306,6 +6386,7 @@
     ],
     "KL": [
       "KL-awas",
+      "KL-coir-workers-welfare-fund",
       "KL-credit",
       "KL-indira-gandhi-national-old-age-pension",
       "KL-indira-guarantees",
@@ -6720,7 +6801,8 @@
       "MH-लेक-लाड़की",
       "MH-वार्षिक",
       "MH-वेरिफिकेशन-अभियान",
-      "MH-सत्यापन-अभियान"
+      "MH-सत्यापन-अभियान",
+      "MH-सौर-कृषि-फीडर"
     ],
     "UK": [
       "UK-abandoned-women-s-pension",
@@ -6823,6 +6905,7 @@
       "AS-mahila-udyamita-abhiyaan"
     ],
     "ML": [
+      "ML-g-ram-g",
       "ML-north-east-special-infrastructure-development"
     ],
     "PY": [
@@ -6840,7 +6923,8 @@
       "MN-integrated-monthly-pension",
       "MN-motilal-oswal-midcap-fund",
       "MN-msmt",
-      "MN-uti-aggressive-hybrid-fund"
+      "MN-uti-aggressive-hybrid-fund",
+      "MN-women-empowerment-manipur"
     ],
     "GA": [
       "GA-beneficiaries-of-goa-ujjwala"
@@ -6856,5 +6940,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-14"
+  "saved": "2026-12-15"
 }
