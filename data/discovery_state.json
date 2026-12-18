@@ -5352,6 +5352,10 @@
     "https://www.newindianexpress.com/states/west-bengal/2026/Oct/30/west-bengal-govt-alleges-irregularities-in-swasthya-sathi-scheme-orders-forensic-audit": [
       "2026-12-17",
       "WB"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4562": [
+      "2026-12-18",
+      "BR"
     ]
   },
   "queries": {
@@ -5461,7 +5465,7 @@
     "bing_news|Jharkhand announces welfare scheme crore": "2026-12-12",
     "bing_news|Jammu and Kashmir योजना करोड़ राशि खाते में अंतरित": "2026-12-12",
     "bing_news|Karnataka announces welfare scheme crore": "2026-12-12",
-    "bing_news|महाराष्ट्र नई योजना शुरू लाभार्थी": "2026-12-09",
+    "bing_news|महाराष्ट्र नई योजना शुरू लाभार्थी": "2026-12-18",
     "bing_news|मध्य प्रदेश नई योजना शुरू लाभार्थी": "2026-12-12",
     "bing_news|Punjab announces welfare scheme crore": "2026-12-12",
     "bing_news|Rajasthan new scheme launched yojana beneficiaries": "2026-12-12",
@@ -5508,9 +5512,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-11-07": {
-        "discovery": 17
-      },
       "2026-11-08": {
         "discovery": 17
       },
@@ -5624,30 +5625,14 @@
       },
       "2026-12-17": {
         "discovery": 16
+      },
+      "2026-12-18": {
+        "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-07": {
-        "CENTRE": 1,
-        "BR": 1,
-        "CG": 1,
-        "DL": 1,
-        "GJ": 1,
-        "HP": 1,
-        "HR": 1,
-        "JH": 1,
-        "JK": 1,
-        "KA": 1,
-        "MH": 1,
-        "MP": 1,
-        "PB": 1,
-        "RJ": 1,
-        "TN": 1,
-        "UK": 1,
-        "UP": 1
-      },
       "2026-11-08": {
         "CENTRE": 1,
         "BR": 1,
@@ -6275,13 +6260,16 @@
         "TR": 1,
         "TS": 1,
         "WB": 1
+      },
+      "2026-12-18": {
+        "MH": 1
       }
     }
   },
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4561,
+      "max_id": 4562,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -7060,5 +7048,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-17"
+  "saved": "2026-12-18"
 }
