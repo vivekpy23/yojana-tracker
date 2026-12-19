@@ -20,7 +20,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -45,7 +45,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -70,7 +70,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -95,7 +95,45 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "AP-national-programme",
+    "state": "AP",
+    "name": "National Programme",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "AP-gati-shakti",
+    "state": "AP",
+    "name": "PM GATI Shakti",
+    "aliases": [],
+    "department": "Ministry of Steel",
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -139,7 +177,26 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "AP-ultra-mega-solar-power-parks",
+    "state": "AP",
+    "name": "Ultra Mega Solar Power Parks Scheme",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -164,7 +221,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -189,7 +246,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -214,7 +271,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -239,7 +296,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -264,7 +321,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -289,7 +346,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -314,7 +371,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-22",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -339,7 +396,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -364,7 +421,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Awas|\\bPMAY|PM Awas)"
   },
@@ -389,7 +446,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -409,6 +466,25 @@
     "meta_from": "news",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "BR-आंकड़े",
+    "state": "BR",
+    "name": "आंकड़े योजना",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -542,6 +618,25 @@
     "meta_from": "news",
     "first_seen": "2026-10-22",
     "last_seen": "2026-10-22",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "BR-एवं-चांदन-जलाशय",
+    "state": "BR",
+    "name": "एवं चांदन जलाशय योजना",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2143,7 +2238,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2168,7 +2263,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2193,7 +2288,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -2218,7 +2313,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (National Health Mission|\\bNHM\\b)"
   },
@@ -2243,7 +2338,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2268,7 +2363,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Awas|\\bPMAY|PM Awas)"
   },
@@ -2293,7 +2388,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2337,7 +2432,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Ayushman Bharat|PM-?JAY\\b)"
   },
@@ -2362,7 +2457,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2387,7 +2482,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2431,7 +2526,26 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "DL-उड़ान-अभियान",
+    "state": "DL",
+    "name": "उड़ान अभियान",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2474,6 +2588,25 @@
     "funding_evidence": ""
   },
   {
+    "id": "DL-तलाशी-अभियान",
+    "state": "DL",
+    "name": "तलाशी अभियान",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
     "id": "DL-तुरंत-बचाव-अभियान",
     "state": "DL",
     "name": "तुरंत बचाव अभियान",
@@ -2508,6 +2641,44 @@
     "meta_from": "news",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "DL-पूरे-अभियान",
+    "state": "DL",
+    "name": "पूरे अभियान",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "DL-संयुक्त-अभियान",
+    "state": "DL",
+    "name": "संयुक्त अभियान",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2570,7 +2741,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2595,7 +2766,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -2620,7 +2791,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2645,7 +2816,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2670,7 +2841,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2695,7 +2866,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2720,7 +2891,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -2745,7 +2916,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Awas|\\bPMAY|PM Awas)"
   },
@@ -2770,7 +2941,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2795,7 +2966,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2820,7 +2991,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -2845,7 +3016,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2870,7 +3041,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2895,7 +3066,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -2920,7 +3091,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2945,7 +3116,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2970,7 +3141,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -2995,7 +3166,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3020,7 +3191,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Awas|\\bPMAY|PM Awas)"
   },
@@ -3045,7 +3216,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Samagra Shiksha)"
   },
@@ -3070,7 +3241,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3095,7 +3266,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3120,7 +3291,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3145,7 +3316,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3170,7 +3341,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3195,7 +3366,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3220,7 +3391,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3245,7 +3416,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3270,7 +3441,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3295,7 +3466,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (National Health Mission|\\bNHM\\b)"
   },
@@ -3320,7 +3491,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3345,7 +3516,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3370,7 +3541,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3395,7 +3566,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3420,7 +3591,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3445,7 +3616,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3470,7 +3641,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3495,7 +3666,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3520,7 +3691,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3545,7 +3716,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3567,9 +3738,47 @@
     ],
     "meta_from": "config",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "Karnataka's own guarantee schemes, funded from the state budget"
+  },
+  {
+    "id": "KA-gruha-jyothi",
+    "state": "KA",
+    "name": "Gruha Jyothi",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "KA-gruha-lakshmi",
+    "state": "KA",
+    "name": "Gruha Lakshmi",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
   },
   {
     "id": "KL-cooperative-housing",
@@ -3592,7 +3801,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3673,6 +3882,63 @@
     "funding_evidence": ""
   },
   {
+    "id": "MH-employees-state-insurance",
+    "state": "MH",
+    "name": "Employees’ State Insurance Scheme (ESIS)",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MH-green-climate-fund",
+    "state": "MH",
+    "name": "Green Climate Fund (GCF)",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MH-jal-jeevan-mission",
+    "state": "MH",
+    "name": "Jal Jeevan Mission",
+    "aliases": [],
+    "department": "Public Works Department",
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "centrally_sponsored",
+    "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Jal Jeevan Mission)"
+  },
+  {
     "id": "MH-mahatma-jyotiba-phule-jan-arogya",
     "state": "MH",
     "name": "Mahatma Jyotiba Phule Jan Arogya Yojana",
@@ -3693,7 +3959,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3718,7 +3984,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3752,7 +4018,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3777,7 +4043,26 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MH-national-disaster-response-fund",
+    "state": "MH",
+    "name": "National Disaster Response Fund (NDRF)",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3821,7 +4106,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Awas|\\bPMAY|PM Awas)"
   },
@@ -3864,6 +4149,44 @@
     "funding_evidence": ""
   },
   {
+    "id": "MH-punyashlok-ahilyadevi-holkar-shetkari-karj-mukti",
+    "state": "MH",
+    "name": "Punyashlok Ahilyadevi Holkar Shetkari Karj Mukti Yojana",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MH-rozgar-ajeevika-mission",
+    "state": "MH",
+    "name": "Rozgar & Ajeevika Mission (Gramin)",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
     "id": "MH-special-project-fund",
     "state": "MH",
     "name": "Special Project Fund",
@@ -3879,6 +4202,25 @@
     "meta_from": "news",
     "first_seen": "2026-10-21",
     "last_seen": "2026-10-21",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MH-viksit-bharat-guarantee",
+    "state": "MH",
+    "name": "Viksit Bharat Guarantee",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3903,7 +4245,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3928,7 +4270,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -3953,7 +4295,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -3978,7 +4320,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4003,7 +4345,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Jal Jeevan Mission)"
   },
@@ -4047,7 +4389,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4072,7 +4414,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4097,7 +4439,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4122,7 +4464,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4147,7 +4489,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4191,7 +4533,45 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MP-जबलपुर-निवेश",
+    "state": "MP",
+    "name": "जबलपुर निवेश योजना",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "unknown",
+    "funding_evidence": ""
+  },
+  {
+    "id": "MP-निवेश",
+    "state": "MP",
+    "name": "निवेश योजना",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4216,7 +4596,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4241,7 +4621,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4266,7 +4646,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4291,7 +4671,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4316,7 +4696,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4341,7 +4721,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4366,7 +4746,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4391,7 +4771,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4416,7 +4796,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4479,7 +4859,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4504,7 +4884,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4548,7 +4928,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4592,7 +4972,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4617,7 +4997,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4642,7 +5022,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4667,7 +5047,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (\\bAMRUT\\b|Atal Mission for Rejuvenation)"
   },
@@ -4692,7 +5072,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4717,7 +5097,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4742,7 +5122,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4767,7 +5147,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4792,9 +5172,28 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
+  },
+  {
+    "id": "TN-mission",
+    "state": "TN",
+    "name": "CM Mission",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "state",
+    "funding_evidence": "named as a Chief Minister's scheme"
   },
   {
     "id": "TN-breakfast",
@@ -4822,7 +5221,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -4904,7 +5303,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -4937,7 +5336,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "Tamil Nadu's own scheme, funded from the state budget"
   },
@@ -4978,7 +5377,7 @@
     ],
     "meta_from": "config",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "Tamil Nadu's own scheme, funded from the state budget"
   },
@@ -5022,7 +5421,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5104,7 +5503,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5145,7 +5544,7 @@
     ],
     "meta_from": "config",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "Tamil Nadu's own scheme, funded from the state budget"
   },
@@ -5170,7 +5569,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -5195,7 +5594,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -5220,7 +5619,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5264,7 +5663,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5289,7 +5688,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5314,7 +5713,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5339,7 +5738,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5364,7 +5763,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-22",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5389,7 +5788,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Jal Jeevan Mission)"
   },
@@ -5414,9 +5813,85 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Pradhan Mantri Gram Sadak|\\bPMGSY\\b)"
+  },
+  {
+    "id": "UP-kamal",
+    "state": "UP",
+    "name": "CM Kamal Yojana",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "state",
+    "funding_evidence": "named as a Chief Minister's scheme"
+  },
+  {
+    "id": "UP-karmasheel-atmanirbhar-mahila-labh",
+    "state": "UP",
+    "name": "Chief Minister Karmasheel Atmanirbhar Mahila Labh Yojana",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "state",
+    "funding_evidence": "named as a Chief Minister's scheme"
+  },
+  {
+    "id": "UP-kisan-kalyan",
+    "state": "UP",
+    "name": "Chief Minister Kisan Kalyan Yojana",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "state",
+    "funding_evidence": "named as a Chief Minister's scheme"
+  },
+  {
+    "id": "UP-krishak-durghatna-kalyan",
+    "state": "UP",
+    "name": "Chief Minister Krishak Durghatna Kalyan Yojana",
+    "aliases": [],
+    "department": null,
+    "description": null,
+    "level": null,
+    "official_url": null,
+    "sources": [],
+    "discovered_via": [
+      "news"
+    ],
+    "meta_from": "news",
+    "first_seen": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "funding": "state",
+    "funding_evidence": "named as a Chief Minister's scheme"
   },
   {
     "id": "UP-jal-jeevan-mission",
@@ -5439,7 +5914,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Jal Jeevan Mission)"
   },
@@ -5464,7 +5939,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -5487,7 +5962,7 @@
     ],
     "meta_from": "config",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -5509,7 +5984,7 @@
     ],
     "meta_from": "config",
     "first_seen": "2026-10-19",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "state",
     "funding_evidence": "named as a Chief Minister's scheme"
   },
@@ -5534,7 +6009,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5559,7 +6034,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "centrally_sponsored",
     "funding_evidence": "name matches the Union Budget's Centrally Sponsored Scheme list (Samagra Shiksha)"
   },
@@ -5584,7 +6059,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5628,7 +6103,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
@@ -5691,7 +6166,7 @@
     ],
     "meta_from": "prs",
     "first_seen": "2026-10-21",
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-19",
     "funding": "unknown",
     "funding_evidence": ""
   },
