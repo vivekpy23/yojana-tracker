@@ -5555,7 +5555,7 @@
     "bing_news|Jharkhand scheme crore transferred to beneficiaries accounts": "2026-12-14",
     "bing_news|Jammu and Kashmir नई योजना शुरू लाभार्थी": "2026-12-14",
     "bing_news|Karnataka scheme crore transferred to beneficiaries accounts": "2026-12-14",
-    "bing_news|महाराष्ट्र सरकार योजना घोषणा कोटी": "2026-12-11",
+    "bing_news|महाराष्ट्र सरकार योजना घोषणा कोटी": "2026-12-20",
     "bing_news|मध्य प्रदेश सरकार योजना घोषणा करोड़": "2026-12-14",
     "bing_news|Punjab scheme crore transferred to beneficiaries accounts": "2026-12-14",
     "bing_news|Rajasthan announces welfare scheme crore": "2026-12-14",
@@ -5568,9 +5568,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-11-09": {
-        "discovery": 16
-      },
       "2026-11-10": {
         "discovery": 16
       },
@@ -5684,29 +5681,14 @@
       },
       "2026-12-19": {
         "discovery": 16
+      },
+      "2026-12-20": {
+        "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-09": {
-        "AP": 1,
-        "AR": 1,
-        "AS": 1,
-        "GA": 1,
-        "KL": 1,
-        "MH": 1,
-        "ML": 1,
-        "MN": 1,
-        "MZ": 1,
-        "NL": 1,
-        "OD": 1,
-        "PY": 1,
-        "SK": 1,
-        "TR": 1,
-        "TS": 1,
-        "WB": 1
-      },
       "2026-11-10": {
         "AP": 1,
         "AR": 1,
@@ -6318,6 +6300,9 @@
         "TR": 1,
         "TS": 1,
         "WB": 1
+      },
+      "2026-12-20": {
+        "MH": 1
       }
     }
   },
@@ -7110,5 +7095,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-19"
+  "saved": "2026-12-20"
 }
