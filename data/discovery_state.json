@@ -5412,6 +5412,18 @@
     "https://telanganatoday.com/tag/annapurna-food-scheme": [
       "2026-12-19",
       "TS"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4565": [
+      "2026-12-22",
+      "BR"
+    ],
+    "https://www.newindianexpress.com/states/maharashtra/2026/Dec/20/bank-of-maharashtra-cyber-fraud-rs-9-crore-frozen-rs-25-crore-returned-to-original-accounts": [
+      "2026-12-22",
+      "MH"
+    ],
+    "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece": [
+      "2026-12-22",
+      "MH"
     ]
   },
   "queries": {
@@ -5563,17 +5575,11 @@
     "bing_news|Uttarakhand new scheme launched yojana beneficiaries": "2026-12-14",
     "bing_news|उत्तर प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-14",
     "bing_news|महाराष्ट्र सरकार योजना घोषणा करोड़": "2026-12-12",
-    "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-13",
+    "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-22",
     "bing_news|महाराष्ट्र योजना कोटी रक्कम खात्यात जमा": "2026-12-14"
   },
   "usage": {
     "bing_news": {
-      "2026-11-10": {
-        "discovery": 16
-      },
-      "2026-11-11": {
-        "discovery": 16
-      },
       "2026-11-12": {
         "discovery": 1
       },
@@ -5683,48 +5689,15 @@
         "discovery": 16
       },
       "2026-12-20": {
+        "discovery": 1
+      },
+      "2026-12-22": {
         "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-10": {
-        "AP": 1,
-        "AR": 1,
-        "AS": 1,
-        "GA": 1,
-        "KL": 1,
-        "MH": 1,
-        "ML": 1,
-        "MN": 1,
-        "MZ": 1,
-        "NL": 1,
-        "OD": 1,
-        "PY": 1,
-        "SK": 1,
-        "TR": 1,
-        "TS": 1,
-        "WB": 1
-      },
-      "2026-11-11": {
-        "AP": 1,
-        "AR": 1,
-        "AS": 1,
-        "GA": 1,
-        "KL": 1,
-        "MH": 1,
-        "ML": 1,
-        "MN": 1,
-        "MZ": 1,
-        "NL": 1,
-        "OD": 1,
-        "PY": 1,
-        "SK": 1,
-        "TR": 1,
-        "TS": 1,
-        "WB": 1
-      },
       "2026-11-12": {
         "MH": 1
       },
@@ -6302,6 +6275,9 @@
         "WB": 1
       },
       "2026-12-20": {
+        "MH": 1
+      },
+      "2026-12-22": {
         "MH": 1
       }
     }
@@ -6309,7 +6285,7 @@
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4564,
+      "max_id": 4565,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -6916,6 +6892,7 @@
       "MH-announces-diwali-bonus-for-women-under-this",
       "MH-fasal-bima",
       "MH-from-mahila-samman",
+      "MH-gram-sadak",
       "MH-kisan",
       "MH-ladki-bahin-yojana",
       "MH-lek-ladki",
@@ -7095,5 +7072,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-20"
+  "saved": "2026-12-22"
 }
