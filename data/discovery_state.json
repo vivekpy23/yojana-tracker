@@ -5496,41 +5496,121 @@
     "https://www.newindianexpress.com/states/uttar-pradesh/2026/Dec/18/cm-yogi-presents-rs-80k-crore-supplementary-budget": [
       "2026-12-23",
       "UP"
+    ],
+    "https://www.jagran.com/bihar/patna-city-patna-nagar-nigam-gets-rs-26-cr-incentive-for-municipal-bonds-40463458.html": [
+      "2026-12-24",
+      "CENTRE"
+    ],
+    "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/24/andhra-pradesh-to-revive-789-loss-making-lift-schemes-with-903-mw-solar-power": [
+      "2026-12-24",
+      "AP"
+    ],
+    "https://www.newindianexpress.com/states/andhra-pradesh/2026/Dec/24/rs-94626-crore-loans-provided-to-msmes-in-andhra-pradesh": [
+      "2026-12-24",
+      "AP"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4568": [
+      "2026-12-24",
+      "BR"
+    ],
+    "https://www.newindianexpress.com/india/2026/Dec/22/jharkhand-assembly-passes-rs-7841-crore-second-supplementary-budget-amid-bjp-protest": [
+      "2026-12-24",
+      "JH"
+    ],
+    "https://infra.economictimes.indiatimes.com/news/urban-infrastructure/karnataka-cm-announces-16000-crore-rural-development-projects-targets-15-lakh-housing-sites/136051429": [
+      "2026-12-24",
+      "KA"
+    ],
+    "https://www.indiatoday.in/india/story/karnataka-rural-roads-adb-loan-pragati-patha-scheme-3062851-2026-12-16": [
+      "2026-12-24",
+      "KA"
+    ],
+    "https://www.moneycontrol.com/news/india/karnataka-s-tax-collections-rise-17-3-but-welfare-commitments-add-to-spending-pressure-14103777.html": [
+      "2026-12-24",
+      "KA"
+    ],
+    "https://www.deccanherald.com/india/karnataka/bengaluru/karnataka-cm-d-k-shivakumar-to-roll-out-rs-353-crore-welfare-package-for-17771-beneficiaries-on-monday-4235801": [
+      "2026-12-24",
+      "KA"
+    ],
+    "https://www.indiatoday.in/india/video/malabar-group-announces-200-crore-csr-initiative-for-kerala-ytvd-3064960-2026-12-19": [
+      "2026-12-24",
+      "KL"
+    ],
+    "https://www.thehindu.com/news/national/kerala/keralam-cabinet-sanctions-4303-crore-for-payment-of-pravasi-pension/article71848133.ece": [
+      "2026-12-24",
+      "KL"
+    ],
+    "https://www.livemint.com/money/personal-finance/annapurna-yojana-explained-who-is-eligible-how-to-apply-online-and-what-happens-to-lakshmir-bhandar-beneficiaries-11779434209991.html": [
+      "2026-12-24",
+      "ML"
+    ],
+    "https://www.newindianexpress.com/states/odisha/2026/Dec/23/odisha-govt-to-wrap-up-pmay-g-beneficiary-verification-by-mid-jan-minister": [
+      "2026-12-24",
+      "OD"
+    ],
+    "https://www.thehindu.com/news/cities/puducherry/sports-infrastructure-in-puducherry-set-to-undergo-makeover-under-centres-sasci-scheme/article71807568.ece": [
+      "2026-12-24",
+      "PY"
+    ],
+    "https://www.moneycontrol.com/news/india/tn-cm-vijay-rolls-out-elderly-health-insurance-scheme-how-to-apply-what-are-the-benefits-14092457.html": [
+      "2026-12-24",
+      "TN"
+    ],
+    "https://hindi.news18.com/news/uttar-pradesh/lucknow-cm-kamal-yojana-live-update-3-crore-women-registration-first-installment-10-thousand-rupees-livenews-11078139.html": [
+      "2026-12-24",
+      "UP"
+    ],
+    "https://www.prabhatkhabar.com/state/uttar-pradesh/up-farmers-scheme-2026-5000-rupees-kisan-kalyan-yojana-12500-crore": [
+      "2026-12-24",
+      "UP"
+    ],
+    "https://www.jagran.com/business/biz-will-25th-installment-of-the-pm-kisan-yojana-be-released-along-with-installment-of-cm-kisan-yojana-40477340.html": [
+      "2026-12-24",
+      "UP"
+    ],
+    "https://health.economictimes.indiatimes.com/news/insurance/ayushman-bharat-cm-health-scheme-to-cover-over-1850-hospitals-in-west-bengal-suvendu-adhikari/133288009": [
+      "2026-12-24",
+      "WB"
+    ],
+    "https://www.newindianexpress.com/states/west-bengal/2026/Dec/15/10-lakh-men-fraudulently-included-in-lakshmir-bhandar-list-bengal-minister-tells-assembly": [
+      "2026-12-24",
+      "WB"
     ]
   },
   "queries": {
     "bing_news|Union government announces welfare scheme crore": "2026-12-09",
-    "bing_news|Andhra Pradesh announces welfare scheme crore": "2026-12-15",
-    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2026-12-15",
-    "bing_news|Assam announces welfare scheme crore": "2026-12-15",
+    "bing_news|Andhra Pradesh announces welfare scheme crore": "2026-12-24",
+    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Assam announces welfare scheme crore": "2026-12-24",
     "bing_news|बिहार नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|छत्तीसगढ़ सरकार योजना घोषणा करोड़": "2026-12-09",
     "bing_news|दिल्ली सरकार योजना घोषणा करोड़": "2026-12-09",
-    "bing_news|Goa announces welfare scheme crore": "2026-12-15",
+    "bing_news|Goa announces welfare scheme crore": "2026-12-24",
     "bing_news|Gujarat scheme crore transferred to beneficiaries accounts": "2026-12-09",
     "bing_news|हिमाचल प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
     "bing_news|हरियाणा नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|झारखंड योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
     "bing_news|Jammu and Kashmir announces welfare scheme crore": "2026-12-09",
     "bing_news|ಕರ್ನಾಟಕ ಯೋಜನೆ ಕೋಟಿ ಖಾತೆಗೆ ಜಮಾ": "2026-12-09",
-    "bing_news|Kerala announces welfare scheme crore": "2026-12-15",
-    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2026-12-15",
-    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2026-12-15",
-    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2026-12-15",
+    "bing_news|Kerala announces welfare scheme crore": "2026-12-24",
+    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2026-12-24",
+    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2026-12-24",
     "bing_news|Madhya Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-09",
-    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2026-12-15",
-    "bing_news|Nagaland announces welfare scheme crore": "2026-12-15",
-    "bing_news|Odisha new scheme launched yojana beneficiaries": "2026-12-15",
+    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Nagaland announces welfare scheme crore": "2026-12-24",
+    "bing_news|Odisha new scheme launched yojana beneficiaries": "2026-12-24",
     "bing_news|पंजाब योजना करोड़ राशि खाते में अंतरित": "2026-12-09",
-    "bing_news|Puducherry announces welfare scheme crore": "2026-12-15",
+    "bing_news|Puducherry announces welfare scheme crore": "2026-12-24",
     "bing_news|राजस्थान सरकार योजना घोषणा करोड़": "2026-12-09",
-    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2026-12-15",
+    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2026-12-24",
     "bing_news|தமிழ்நாடு அரசு திட்டம் அறிவிப்பு கோடி": "2026-12-09",
-    "bing_news|Tripura announces welfare scheme crore": "2026-12-15",
-    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2026-12-15",
+    "bing_news|Tripura announces welfare scheme crore": "2026-12-24",
+    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2026-12-24",
     "bing_news|उत्तराखंड नई योजना शुरू लाभार्थी": "2026-12-09",
     "bing_news|Uttar Pradesh new scheme launched yojana beneficiaries": "2026-12-09",
-    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2026-12-15",
+    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2026-12-24",
     "bing_news|केंद्र सरकार सरकार योजना घोषणा करोड़": "2026-12-16",
     "bing_news|Andhra Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-19",
     "bing_news|Arunachal Pradesh announces welfare scheme crore": "2026-12-19",
@@ -5595,23 +5675,23 @@
     "bing_news|उत्तराखंड सरकार योजना घोषणा करोड़": "2026-12-23",
     "bing_news|Uttar Pradesh announces welfare scheme crore": "2026-12-23",
     "bing_news|West Bengal scheme crore transferred to beneficiaries accounts": "2026-12-17",
-    "bing_news|केंद्र सरकार योजना करोड़ राशि खाते में अंतरित": "2026-12-12",
-    "bing_news|Bihar scheme crore transferred to beneficiaries accounts": "2026-12-12",
-    "bing_news|Chhattisgarh new scheme launched yojana beneficiaries": "2026-12-12",
-    "bing_news|Delhi new scheme launched yojana beneficiaries": "2026-12-12",
-    "bing_news|गुजरात नई योजना शुरू लाभार्थी": "2026-12-12",
-    "bing_news|Himachal Pradesh announces welfare scheme crore": "2026-12-12",
-    "bing_news|Haryana scheme crore transferred to beneficiaries accounts": "2026-12-12",
-    "bing_news|Jharkhand announces welfare scheme crore": "2026-12-12",
-    "bing_news|Jammu and Kashmir योजना करोड़ राशि खाते में अंतरित": "2026-12-12",
-    "bing_news|Karnataka announces welfare scheme crore": "2026-12-12",
+    "bing_news|केंद्र सरकार योजना करोड़ राशि खाते में अंतरित": "2026-12-24",
+    "bing_news|Bihar scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Chhattisgarh new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Delhi new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|गुजरात नई योजना शुरू लाभार्थी": "2026-12-24",
+    "bing_news|Himachal Pradesh announces welfare scheme crore": "2026-12-24",
+    "bing_news|Haryana scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Jharkhand announces welfare scheme crore": "2026-12-24",
+    "bing_news|Jammu and Kashmir योजना करोड़ राशि खाते में अंतरित": "2026-12-24",
+    "bing_news|Karnataka announces welfare scheme crore": "2026-12-24",
     "bing_news|महाराष्ट्र नई योजना शुरू लाभार्थी": "2026-12-18",
-    "bing_news|मध्य प्रदेश नई योजना शुरू लाभार्थी": "2026-12-12",
-    "bing_news|Punjab announces welfare scheme crore": "2026-12-12",
-    "bing_news|Rajasthan new scheme launched yojana beneficiaries": "2026-12-12",
-    "bing_news|Tamil Nadu new scheme launched yojana beneficiaries": "2026-12-12",
-    "bing_news|Uttarakhand scheme crore transferred to beneficiaries accounts": "2026-12-12",
-    "bing_news|उत्तर प्रदेश सरकार योजना घोषणा करोड़": "2026-12-12",
+    "bing_news|मध्य प्रदेश नई योजना शुरू लाभार्थी": "2026-12-24",
+    "bing_news|Punjab announces welfare scheme crore": "2026-12-24",
+    "bing_news|Rajasthan new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Tamil Nadu new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Uttarakhand scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|उत्तर प्रदेश सरकार योजना घोषणा करोड़": "2026-12-24",
     "bing_news|Union government new scheme launched yojana beneficiaries": "2026-12-13",
     "bing_news|बिहार योजना करोड़ राशि खाते में अंतरित": "2026-12-13",
     "bing_news|छत्तीसगढ़ नई योजना शुरू लाभार्थी": "2026-12-13",
@@ -5652,9 +5732,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-11-13": {
-        "discovery": 1
-      },
       "2026-11-14": {
         "discovery": 1
       },
@@ -5765,14 +5842,14 @@
       },
       "2026-12-23": {
         "discovery": 17
+      },
+      "2026-12-24": {
+        "discovery": 32
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-13": {
-        "MH": 1
-      },
       "2026-11-14": {
         "MH": 1
       },
@@ -6367,13 +6444,47 @@
         "TN": 1,
         "UK": 1,
         "UP": 1
+      },
+      "2026-12-24": {
+        "CENTRE": 1,
+        "AP": 1,
+        "AR": 1,
+        "AS": 1,
+        "BR": 1,
+        "CG": 1,
+        "DL": 1,
+        "GA": 1,
+        "GJ": 1,
+        "HP": 1,
+        "HR": 1,
+        "JH": 1,
+        "JK": 1,
+        "KA": 1,
+        "KL": 1,
+        "MH": 1,
+        "ML": 1,
+        "MN": 1,
+        "MP": 1,
+        "MZ": 1,
+        "NL": 1,
+        "OD": 1,
+        "PB": 1,
+        "PY": 1,
+        "RJ": 1,
+        "SK": 1,
+        "TN": 1,
+        "TR": 1,
+        "TS": 1,
+        "UK": 1,
+        "UP": 1,
+        "WB": 1
       }
     }
   },
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4567,
+      "max_id": 4568,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -6393,6 +6504,7 @@
       "WB-digital-agriculture-mission",
       "WB-economic-times-annapurna",
       "WB-et-online-annapurna",
+      "WB-health",
       "WB-hindu-annapurna",
       "WB-home-news-india-annapurna",
       "WB-indiramma-illu-housing",
@@ -6402,6 +6514,7 @@
       "WB-krishak-samman-nidhi",
       "WB-lakshmi-bhandar",
       "WB-lakshmir-bhandar-replaced-by-annapurna",
+      "WB-mint-annapurna",
       "WB-modi-s-programme",
       "WB-muft-bijli",
       "WB-national-mission",
@@ -6411,7 +6524,9 @@
       "WB-rate-income-tax-calulator-west-bengal-annapurna",
       "WB-save-print-comment-synopsis-west-bengal-s-annapurna",
       "WB-sept-annapurna",
+      "WB-swasthya-bima",
       "WB-today-news-annapurna",
+      "WB-west-bengal-launches-annapurna",
       "WB-west-bengal-s-paschim-banga-awas"
     ],
     "PB": [
@@ -6457,6 +6572,7 @@
       "TN-comprehensive-health-insurance",
       "TN-comprehensive-road-infrastructure-development-programme",
       "TN-distributes-gold-rings-after-inaugurating-new-welfare",
+      "TN-elderly-health-insurance",
       "TN-eligibility-and-benefits-named-muthalamaicharin-muthiyor-kaappittu-thittam",
       "TN-jan-arogya",
       "TN-kisan",
@@ -6467,6 +6583,7 @@
       "TN-maternal-uncle-gold-ring",
       "TN-month-to-women-under-new",
       "TN-motilal-oswal-midcap-fund",
+      "TN-muthalamaicharin-muthiyor-kaappittu-thittam",
       "TN-nutrition-and-fitness-under-new-health-programme",
       "TN-rooftop-solar-subsidy",
       "TN-s-breakfast",
@@ -6507,6 +6624,7 @@
       "AP-check-eligibility-annadata-sukhibhav",
       "AP-gati-shakti",
       "AP-generic-pharmacy",
+      "AP-global-horticulture-mission",
       "AP-jal-jeevan-mission",
       "AP-jeevan-jyoti-bima",
       "AP-kisan-samman-nidhi",
@@ -6592,6 +6710,7 @@
       "KL-indira-guarantees",
       "KL-national-health-mission",
       "KL-national-social-assistance-programme",
+      "KL-pravasi-pension",
       "KL-sahara",
       "KL-state-support-mission",
       "KL-vridh-sukh-dekhbhal"
@@ -6702,6 +6821,7 @@
     "UP": [
       "UP-abhyudaya",
       "UP-awas",
+      "UP-ist-kamal",
       "UP-ist-ujjwala",
       "UP-ist-yeida-plot",
       "UP-kamal",
@@ -6723,9 +6843,11 @@
       "UP-up-old-pension",
       "UP-अग्निपथ-सैन्य-भर्ती",
       "UP-अधिक-प्रधानमंत्री-उज्ज्वला",
+      "UP-अभी-सीएम-कमल",
       "UP-अवध-विहार",
       "UP-आंकड़े",
       "UP-आएगी-ग्रुप-हाउसिंग",
+      "UP-आएगी-पीएम-किसान",
       "UP-आपके-पीएम-किसान",
       "UP-आवास",
       "UP-आवासीय",
@@ -6734,6 +6856,7 @@
       "UP-उज्ज्वला",
       "UP-उत्तर-प्रदेश-फिरोजाबाद-सीएम-कमल",
       "UP-उत्तर-प्रदेश-ब्याज-माफी",
+      "UP-उत्तर-प्रदेश-लखनऊ-सीएम-कमल",
       "UP-उन्हें-आवास",
       "UP-उन्होंने-रानी-लक्ष्मीबाई-स्कूटी",
       "UP-ऑक्शन",
@@ -6756,6 +6879,7 @@
       "UP-पहुंची-अग्निपथ",
       "UP-पात्र-बालिका",
       "UP-पीएम-किसान",
+      "UP-पोस्टर-सीएम-कमल",
       "UP-प्रधानमंत्री-आवास",
       "UP-प्रधानमंत्री-इंटर्नशिप",
       "UP-प्रधानमंत्री-उज्ज्वला",
@@ -6780,10 +6904,13 @@
       "UP-लाड़ली-बहना",
       "UP-विकास",
       "UP-वृद्धावस्था-पेंशन",
+      "UP-संसदीय-क्षेत्र-वाराणसी-सीएम-कमल",
       "UP-सबसे-खास-बात-कि",
+      "UP-समय-पीएम-किसान",
       "UP-सरकारी",
       "UP-सरकारी-पेंशन",
       "UP-सीएम-कमल",
+      "UP-सीएम-किसान-कल्यान",
       "UP-सौमित्र-विहार-आवासीय",
       "UP-स्कूटी",
       "UP-स्वच्छ-भारत-मिशन",
@@ -7127,6 +7254,8 @@
       "KA-karnataka-state-guarantee",
       "KA-mudra",
       "KA-prayojakathva",
+      "KA-rural-development",
+      "KA-rural-road-connectivity",
       "KA-s-rural-development",
       "KA-s-rural-road-connectivity",
       "KA-shakti-and-yuva-nidhi",
@@ -7178,5 +7307,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-23"
+  "saved": "2026-12-24"
 }
