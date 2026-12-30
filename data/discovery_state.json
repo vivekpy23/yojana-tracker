@@ -5896,6 +5896,26 @@
     "https://www.aajtak.in/india/news/video/pm-modi-launches-women-centric-schemes-in-varanasi-ahead-of-up-assembly-polls-ytvd-2728393-2026-12-22": [
       "2026-12-28",
       "UP"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4578": [
+      "2026-12-30",
+      "BR"
+    ],
+    "https://www.aajtak.in/agriculture/agriculture-rural-news/story/maharashtra-drought-relief-farmers-monthly-aid-cm-devendra-fadnavis-announde-rs-57557-crore-package-dpmx-smsr-2722881-2026-12-16": [
+      "2026-12-30",
+      "MH"
+    ],
+    "https://hindi.business-standard.com/india-news/maharashtra-announces-rs-57557-crore-drought-relief-package-for-farmers-id-17950535619/": [
+      "2026-12-30",
+      "MH"
+    ],
+    "https://navbharattimes.indiatimes.com/metro/mumbai/politics/ladki-bahin-yojana-november-and-december-installment-status-eknath-shinde-shares-big-update-know-all-about/articleshow/137144436.cms": [
+      "2026-12-30",
+      "MH"
+    ],
+    "https://www.abplive.com/agriculture/maharshtra-farmers-to-get-2000-ruppes-monthly-financial-assistance-cm-devendra-fadnavis-3227512": [
+      "2026-12-30",
+      "MH"
     ]
   },
   "queries": {
@@ -6046,15 +6066,12 @@
     "bing_news|Tamil Nadu announces welfare scheme crore": "2026-12-26",
     "bing_news|Uttarakhand new scheme launched yojana beneficiaries": "2026-12-26",
     "bing_news|उत्तर प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-26",
-    "bing_news|महाराष्ट्र सरकार योजना घोषणा करोड़": "2026-12-12",
+    "bing_news|महाराष्ट्र सरकार योजना घोषणा करोड़": "2026-12-30",
     "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-22",
     "bing_news|महाराष्ट्र योजना कोटी रक्कम खात्यात जमा": "2026-12-23"
   },
   "usage": {
     "bing_news": {
-      "2026-11-19": {
-        "discovery": 32
-      },
       "2026-11-20": {
         "discovery": 32
       },
@@ -6164,46 +6181,15 @@
         "discovery": 32
       },
       "2026-12-29": {
+        "discovery": 1
+      },
+      "2026-12-30": {
         "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-19": {
-        "CENTRE": 1,
-        "AP": 1,
-        "AR": 1,
-        "AS": 1,
-        "BR": 1,
-        "CG": 1,
-        "DL": 1,
-        "GA": 1,
-        "GJ": 1,
-        "HP": 1,
-        "HR": 1,
-        "JH": 1,
-        "JK": 1,
-        "KA": 1,
-        "KL": 1,
-        "MH": 1,
-        "ML": 1,
-        "MN": 1,
-        "MP": 1,
-        "MZ": 1,
-        "NL": 1,
-        "OD": 1,
-        "PB": 1,
-        "PY": 1,
-        "RJ": 1,
-        "SK": 1,
-        "TN": 1,
-        "TR": 1,
-        "TS": 1,
-        "UK": 1,
-        "UP": 1,
-        "WB": 1
-      },
       "2026-11-20": {
         "CENTRE": 1,
         "AP": 1,
@@ -6812,6 +6798,9 @@
         "WB": 1
       },
       "2026-12-29": {
+        "MH": 1
+      },
+      "2026-12-30": {
         "MH": 1
       }
     }
@@ -6819,7 +6808,7 @@
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4577,
+      "max_id": 4578,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -7554,6 +7543,7 @@
       "MH-subhadra",
       "MH-sukanya-samriddhi-sukanya-samriddhi",
       "MH-viksit-bharat-guarantee",
+      "MH-इससे",
       "MH-कटौती",
       "MH-कि",
       "MH-किसान-कर्ज-माफी",
@@ -7563,6 +7553,7 @@
       "MH-घटाया",
       "MH-जांच",
       "MH-जिला-वार्षिक",
+      "MH-जी-राम-जी",
       "MH-जुड़ें-लाडली",
       "MH-पात्रता-सत्यापन-अभियान",
       "MH-पीएम-किसान",
@@ -7578,6 +7569,7 @@
       "MH-वार्षिक",
       "MH-वेरिफिकेशन-अभियान",
       "MH-सत्यापन-अभियान",
+      "MH-सूखा-राहत",
       "MH-सौर-कृषि-फीडर"
     ],
     "UK": [
@@ -7734,5 +7726,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-29"
+  "saved": "2026-12-30"
 }
