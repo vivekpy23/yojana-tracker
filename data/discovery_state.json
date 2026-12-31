@@ -5916,6 +5916,22 @@
     "https://www.abplive.com/agriculture/maharshtra-farmers-to-get-2000-ruppes-monthly-financial-assistance-cm-devendra-fadnavis-3227512": [
       "2026-12-30",
       "MH"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4579": [
+      "2026-12-31",
+      "BR"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4580": [
+      "2026-12-31",
+      "BR"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4581": [
+      "2026-12-31",
+      "BR"
+    ],
+    "https://www.news18.com/india/rs-92-crore-siphoned-from-bcci-state-scheme-accounts-as-cyberattack-hits-bank-of-maharashtra-ws-lrt-10475037.html": [
+      "2026-12-31",
+      "MH"
     ]
   },
   "queries": {
@@ -6067,14 +6083,11 @@
     "bing_news|Uttarakhand new scheme launched yojana beneficiaries": "2026-12-26",
     "bing_news|उत्तर प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-26",
     "bing_news|महाराष्ट्र सरकार योजना घोषणा करोड़": "2026-12-30",
-    "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-22",
+    "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-31",
     "bing_news|महाराष्ट्र योजना कोटी रक्कम खात्यात जमा": "2026-12-23"
   },
   "usage": {
     "bing_news": {
-      "2026-11-20": {
-        "discovery": 32
-      },
       "2026-11-21": {
         "discovery": 1
       },
@@ -6184,46 +6197,15 @@
         "discovery": 1
       },
       "2026-12-30": {
+        "discovery": 1
+      },
+      "2026-12-31": {
         "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-20": {
-        "CENTRE": 1,
-        "AP": 1,
-        "AR": 1,
-        "AS": 1,
-        "BR": 1,
-        "CG": 1,
-        "DL": 1,
-        "GA": 1,
-        "GJ": 1,
-        "HP": 1,
-        "HR": 1,
-        "JH": 1,
-        "JK": 1,
-        "KA": 1,
-        "KL": 1,
-        "MH": 1,
-        "ML": 1,
-        "MN": 1,
-        "MP": 1,
-        "MZ": 1,
-        "NL": 1,
-        "OD": 1,
-        "PB": 1,
-        "PY": 1,
-        "RJ": 1,
-        "SK": 1,
-        "TN": 1,
-        "TR": 1,
-        "TS": 1,
-        "UK": 1,
-        "UP": 1,
-        "WB": 1
-      },
       "2026-11-21": {
         "MH": 1
       },
@@ -6801,6 +6783,9 @@
         "MH": 1
       },
       "2026-12-30": {
+        "MH": 1
+      },
+      "2026-12-31": {
         "MH": 1
       }
     }
@@ -6808,7 +6793,7 @@
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4578,
+      "max_id": 4581,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -7726,5 +7711,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-30"
+  "saved": "2026-12-31"
 }
