@@ -5932,6 +5932,10 @@
     "https://www.news18.com/india/rs-92-crore-siphoned-from-bcci-state-scheme-accounts-as-cyberattack-hits-bank-of-maharashtra-ws-lrt-10475037.html": [
       "2026-12-31",
       "MH"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4582": [
+      "2027-01-01",
+      "BR"
     ]
   },
   "queries": {
@@ -6084,13 +6088,10 @@
     "bing_news|उत्तर प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-26",
     "bing_news|महाराष्ट्र सरकार योजना घोषणा करोड़": "2026-12-30",
     "bing_news|Maharashtra scheme crore transferred to beneficiaries accounts": "2026-12-31",
-    "bing_news|महाराष्ट्र योजना कोटी रक्कम खात्यात जमा": "2026-12-23"
+    "bing_news|महाराष्ट्र योजना कोटी रक्कम खात्यात जमा": "2027-01-01"
   },
   "usage": {
     "bing_news": {
-      "2026-11-21": {
-        "discovery": 1
-      },
       "2026-11-22": {
         "discovery": 1
       },
@@ -6200,15 +6201,15 @@
         "discovery": 1
       },
       "2026-12-31": {
+        "discovery": 1
+      },
+      "2027-01-01": {
         "discovery": 1
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-21": {
-        "MH": 1
-      },
       "2026-11-22": {
         "MH": 1
       },
@@ -6786,6 +6787,9 @@
         "MH": 1
       },
       "2026-12-31": {
+        "MH": 1
+      },
+      "2027-01-01": {
         "MH": 1
       }
     }
@@ -6793,7 +6797,7 @@
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4581,
+      "max_id": 4582,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -7711,5 +7715,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2026-12-31"
+  "saved": "2027-01-01"
 }
