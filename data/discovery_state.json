@@ -5936,41 +5936,69 @@
     "https://cm.bihar.gov.in/users/viewnews.aspx?id=4582": [
       "2027-01-01",
       "BR"
+    ],
+    "https://cm.bihar.gov.in/users/viewnews.aspx?id=4583": [
+      "2027-01-02",
+      "BR"
+    ],
+    "https://navbharattimes.indiatimes.com/government-schemes/others/maharashtra-farmers-will-not-receive-dual-benefits-of-loan-waiver-and-namo-shetkari-mahasanman-nidhi-yojana-simultaneously/articleshow/136592120.cms": [
+      "2027-01-02",
+      "MH"
+    ],
+    "https://www.newindianexpress.com/cities/bhubaneswar/2026/Dec/30/odisha-pension-beneficiaries-told-to-complete-ekyc-by-december-31-to-avoid-losing-assistance": [
+      "2027-01-02",
+      "OD"
+    ],
+    "https://www.moneycontrol.com/news/business/tripura-govt-announces-3-da-and-dr-hike-for-employees-pensioners-14114150.html": [
+      "2027-01-02",
+      "TR"
+    ],
+    "https://economictimes.indiatimes.com/industry/banking/finance/tripura-hikes-da-by-3-for-government-employees-pensioners-to-47-rs-300-crore-annual-cost/articleshow/137177049.cms": [
+      "2027-01-02",
+      "TR"
+    ],
+    "https://www.thehindu.com/news/national/telangana/9000-crore-rythu-bharosa-assistance-for-71-lakh-telangana-farmers-on-february-8-cm-revanth/article71872692.ece": [
+      "2027-01-02",
+      "TS"
+    ],
+    "https://www.news18.com/photogallery/cities/kolkata-news/rs-3000-monthly-aid-for-unemployed-youth-heres-what-west-bengals-yuva-shakti-scheme-offers-ws-l-10153075.html": [
+      "2027-01-02",
+      "WB"
     ]
   },
   "queries": {
     "bing_news|Union government announces welfare scheme crore": "2026-12-27",
-    "bing_news|Andhra Pradesh announces welfare scheme crore": "2026-12-24",
-    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2026-12-24",
-    "bing_news|Assam announces welfare scheme crore": "2026-12-24",
+    "bing_news|Andhra Pradesh announces welfare scheme crore": "2027-01-02",
+    "bing_news|Arunachal Pradesh new scheme launched yojana beneficiaries": "2027-01-02",
+    "bing_news|Assam announces welfare scheme crore": "2027-01-02",
     "bing_news|बिहार नई योजना शुरू लाभार्थी": "2026-12-27",
     "bing_news|छत्तीसगढ़ सरकार योजना घोषणा करोड़": "2026-12-27",
     "bing_news|दिल्ली सरकार योजना घोषणा करोड़": "2026-12-27",
-    "bing_news|Goa announces welfare scheme crore": "2026-12-24",
+    "bing_news|Goa announces welfare scheme crore": "2027-01-02",
     "bing_news|Gujarat scheme crore transferred to beneficiaries accounts": "2026-12-27",
     "bing_news|हिमाचल प्रदेश योजना करोड़ राशि खाते में अंतरित": "2026-12-27",
     "bing_news|हरियाणा नई योजना शुरू लाभार्थी": "2026-12-27",
     "bing_news|झारखंड योजना करोड़ राशि खाते में अंतरित": "2026-12-27",
     "bing_news|Jammu and Kashmir announces welfare scheme crore": "2026-12-27",
     "bing_news|ಕರ್ನಾಟಕ ಯೋಜನೆ ಕೋಟಿ ಖಾತೆಗೆ ಜಮಾ": "2026-12-27",
-    "bing_news|Kerala announces welfare scheme crore": "2026-12-24",
-    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2026-12-24",
-    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2026-12-24",
-    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Kerala announces welfare scheme crore": "2027-01-02",
+    "bing_news|महाराष्ट्र योजना करोड़ राशि खाते में अंतरित": "2027-01-02",
+    "bing_news|Meghalaya new scheme launched yojana beneficiaries": "2027-01-02",
+    "bing_news|Manipur scheme crore transferred to beneficiaries accounts": "2027-01-02",
     "bing_news|Madhya Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-27",
-    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2026-12-24",
-    "bing_news|Nagaland announces welfare scheme crore": "2026-12-24",
-    "bing_news|Odisha new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|Mizoram scheme crore transferred to beneficiaries accounts": "2027-01-02",
+    "bing_news|Nagaland announces welfare scheme crore": "2027-01-02",
+    "bing_news|Odisha new scheme launched yojana beneficiaries": "2027-01-02",
     "bing_news|पंजाब योजना करोड़ राशि खाते में अंतरित": "2026-12-27",
-    "bing_news|Puducherry announces welfare scheme crore": "2026-12-24",
+    "bing_news|Puducherry announces welfare scheme crore": "2027-01-02",
     "bing_news|राजस्थान सरकार योजना घोषणा करोड़": "2026-12-27",
-    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Sikkim scheme crore transferred to beneficiaries accounts": "2027-01-02",
     "bing_news|தமிழ்நாடு அரசு திட்டம் அறிவிப்பு கோடி": "2026-12-27",
-    "bing_news|Tripura announces welfare scheme crore": "2026-12-24",
-    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2026-12-24",
+    "bing_news|Tripura announces welfare scheme crore": "2027-01-02",
+    "bing_news|Telangana scheme crore transferred to beneficiaries accounts": "2027-01-02",
     "bing_news|उत्तराखंड नई योजना शुरू लाभार्थी": "2026-12-27",
     "bing_news|Uttar Pradesh new scheme launched yojana beneficiaries": "2026-12-27",
-    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2026-12-24",
+    "bing_news|West Bengal new scheme launched yojana beneficiaries": "2027-01-02",
     "bing_news|केंद्र सरकार सरकार योजना घोषणा करोड़": "2026-12-28",
     "bing_news|Andhra Pradesh scheme crore transferred to beneficiaries accounts": "2026-12-28",
     "bing_news|Arunachal Pradesh announces welfare scheme crore": "2026-12-28",
@@ -6092,9 +6120,6 @@
   },
   "usage": {
     "bing_news": {
-      "2026-11-22": {
-        "discovery": 1
-      },
       "2026-11-23": {
         "discovery": 1
       },
@@ -6205,14 +6230,14 @@
       },
       "2027-01-01": {
         "discovery": 1
+      },
+      "2027-01-02": {
+        "discovery": 16
       }
     }
   },
   "by_jurisdiction": {
     "bing_news": {
-      "2026-11-22": {
-        "MH": 1
-      },
       "2026-11-23": {
         "MH": 1
       },
@@ -6791,13 +6816,31 @@
       },
       "2027-01-01": {
         "MH": 1
+      },
+      "2027-01-02": {
+        "AP": 1,
+        "AR": 1,
+        "AS": 1,
+        "GA": 1,
+        "KL": 1,
+        "MH": 1,
+        "ML": 1,
+        "MN": 1,
+        "MZ": 1,
+        "NL": 1,
+        "OD": 1,
+        "PY": 1,
+        "SK": 1,
+        "TR": 1,
+        "TS": 1,
+        "WB": 1
       }
     }
   },
   "newsrooms": {
     "https://cm.bihar.gov.in/users/news.aspx": {
       "template": "https://cm.bihar.gov.in/users/viewnews.aspx?id={id}",
-      "max_id": 4582,
+      "max_id": 4583,
       "backfill_done": true,
       "backfill_next": 3932
     }
@@ -6820,6 +6863,7 @@
       "WB-et-online-annapurna",
       "WB-fasal-bima",
       "WB-health",
+      "WB-here-s-what-west-bengal-s-yuva-shakti",
       "WB-hindu-annapurna",
       "WB-home-news-india-annapurna",
       "WB-indiramma-illu-housing",
@@ -7171,6 +7215,7 @@
     "TS": [
       "TS-aasara-pension",
       "TS-awaas",
+      "TS-constituency-support-fund",
       "TS-employees-health",
       "TS-gram-sadak",
       "TS-gruha-jyothi",
@@ -7522,6 +7567,7 @@
       "MH-maharashtra-employment-guarantee",
       "MH-mahila-samman-savings-certificate-mahila-samman",
       "MH-mazi-ladki-bahin",
+      "MH-namo-shetkari-mahasanman-nidhi",
       "MH-national-disaster-response-fund",
       "MH-odisha-s-subhadra",
       "MH-punyashlok-ahilyadevi-holkar-farmer-loan-waiver",
@@ -7532,10 +7578,13 @@
       "MH-subhadra",
       "MH-sukanya-samriddhi-sukanya-samriddhi",
       "MH-viksit-bharat-guarantee",
+      "MH-अहिल्यादेवी-होल्कर-किसान-ऋण-माफी",
       "MH-इससे",
       "MH-कटौती",
       "MH-कि",
+      "MH-किसान",
       "MH-किसान-कर्ज-माफी",
+      "MH-कृषि-ऋण-माफी",
       "MH-केवाईसी-अभियान",
       "MH-क्योंकि-वे",
       "MH-खास",
@@ -7544,9 +7593,12 @@
       "MH-जिला-वार्षिक",
       "MH-जी-राम-जी",
       "MH-जुड़ें-लाडली",
+      "MH-झटका-कर्ज-माफी",
+      "MH-नमो",
       "MH-पात्रता-सत्यापन-अभियान",
       "MH-पीएम-किसान",
       "MH-पुण्यश्लोक-अहिल्यादेवी-होल्कर-शेतकरी-कर्जमाफी",
+      "MH-पुण्यश्लोक-अहिल्यादेवी-होल्कर-शेतकरी-कर्जमुक्ति",
       "MH-प्रमुख",
       "MH-बता-दें-कि",
       "MH-माफी",
@@ -7558,8 +7610,10 @@
       "MH-वार्षिक",
       "MH-वेरिफिकेशन-अभियान",
       "MH-सत्यापन-अभियान",
+      "MH-सरकारी",
       "MH-सूखा-राहत",
-      "MH-सौर-कृषि-फीडर"
+      "MH-सौर-कृषि-फीडर",
+      "MH-हाइलाइट्स-कृषि-कर्ज-माफी"
     ],
     "UK": [
       "UK-abandoned-women-s-pension",
@@ -7715,5 +7769,5 @@
     "AR": [],
     "SK": []
   },
-  "saved": "2027-01-01"
+  "saved": "2027-01-02"
 }
